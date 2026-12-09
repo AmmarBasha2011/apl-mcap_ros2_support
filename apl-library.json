@@ -1,20 +1,20 @@
 {
-  "name": "mcap_ros2_support",
-  "package": "mcap-ros2-support",
-  "version": "1.0.0",
-  "title": "مكتبة mcap_ros2_support — مكتبة mcap_ros2 للغة APL للغة APL",
-  "description": "مكتبة mcap_ros2 للغة APL. كلمات عربية للغة APL تلف حزمة mcap_ros2.",
-  "entry": "mcap_ros2_support_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mcap-ros2-support"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mcap_ros2_support"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mcap_ros2_support"
+ "name": "mcap_ros2_support",
+ "package": "mcap-ros2-support",
+ "version": "1.0.0",
+ "title": "مكتبة mcap_ros2_support للغة APL",
+ "description": "مكتبة mcap_ros2 للغة APL. كلمات عربية للغة APL تلف حزمة mcap_ros2.",
+ "entry": "mcap_ros2_support_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mcap-ros2-support"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mcap_ros2_support"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mcap_ros2_support"
 }
