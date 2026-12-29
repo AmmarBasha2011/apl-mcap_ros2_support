@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mcap_ros2_support للغة APL
 
 مكتبة mcap_ros2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcap_ros2`.
